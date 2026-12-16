@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d1h05cidkigy0"]
+
+[ext_resource type="FontFile" uid="uid://s03rw8wmlcsb" path="res://data/fonts/SuperTux-Medium.ttf" id="1_t0re6"]
+
+[node name="HUD" type="CanvasLayer" unique_id=949181298]
+
+[node name="CoinLabel" type="RichTextLabel" parent="." unique_id=835114961]
+offset_left = 544.0
+offset_right = 638.0
+offset_bottom = 32.0
+theme_override_colors/default_color = Color(1, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_outline_size = 2
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 6
+theme_override_fonts/normal_font = ExtResource("1_t0re6")
+bbcode_enabled = true
+text = "[img]data/images/status/coins-0.png[/img]9999"
+horizontal_alignment = 2
+vertical_alignment = 1

@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://buebkmra814rh"]
+
+[ext_resource type="Script" uid="uid://dfjnic3fix425" path="res://src/creatures/badguys/snail.gd" id="1_hkpac"]
+[ext_resource type="SpriteFrames" uid="uid://dj5ggdxkk0ub4" path="res://data/spriteframes/snail.tres" id="2_hkpac"]
+[ext_resource type="AudioStream" uid="uid://qni5re8f1lq8" path="res://data/sounds/fall.wav" id="3_h0d24"]
+[ext_resource type="AudioStream" uid="uid://106ptpqriw0n" path="res://data/sounds/stomp.wav" id="4_hkpac"]
+[ext_resource type="AudioStream" uid="uid://c26yyr3xa0vnl" path="res://data/sounds/kick.wav" id="5_djo2f"]
+[ext_resource type="AudioStream" uid="uid://c58toxfuyllnl" path="res://data/sounds/ricochet.wav" id="6_h0d24"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_av1ix"]
+size = Vector2(30, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mrsxr"]
+size = Vector2(30, 30)
+
+[node name="Snail" type="CharacterBody2D" unique_id=1476310057]
+z_index = 49
+collision_layer = 4
+collision_mask = 261
+script = ExtResource("1_hkpac")
+
+[node name="Image" type="AnimatedSprite2D" parent="." unique_id=1941396911]
+position = Vector2(-21, -12)
+sprite_frames = ExtResource("2_hkpac")
+animation = &"walk"
+centered = false
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1450328402]
+position = Vector2(15, 17)
+shape = SubResource("RectangleShape2D_av1ix")
+
+[node name="GroundDetector" type="RayCast2D" parent="." unique_id=517074281]
+position = Vector2(0, 11)
+target_position = Vector2(0, 640)
+
+[node name="TuxDetector" type="Area2D" parent="." unique_id=1833962483]
+position = Vector2(-12, 11)
+collision_layer = 8
+collision_mask = 18
+
+[node name="Collision" type="CollisionShape2D" parent="TuxDetector" unique_id=186144828]
+position = Vector2(27, 6)
+shape = SubResource("RectangleShape2D_mrsxr")
+
+[node name="Fall" type="AudioStreamPlayer2D" parent="." unique_id=44938297]
+position = Vector2(-12, 11)
+stream = ExtResource("3_h0d24")
+max_distance = 640.0
+panning_strength = 3.0
+
+[node name="Stomp" type="AudioStreamPlayer2D" parent="." unique_id=619542171]
+position = Vector2(-12, 11)
+stream = ExtResource("4_hkpac")
+max_distance = 640.0
+panning_strength = 3.0
+
+[node name="Kick" type="AudioStreamPlayer2D" parent="." unique_id=2058011308]
+position = Vector2(-12, 11)
+stream = ExtResource("5_djo2f")
+max_distance = 640.0
+panning_strength = 3.0
+
+[node name="Ricochet" type="AudioStreamPlayer2D" parent="." unique_id=1372660884]
+position = Vector2(-12, 11)
+stream = ExtResource("6_h0d24")
+max_distance = 640.0
+panning_strength = 3.0
+
+[node name="Enabler" type="VisibleOnScreenEnabler2D" parent="." unique_id=539630493]
+position = Vector2(-332, 220)
+rect = Rect2(0, -448, 640, 480)
+show_rect = false

@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://m58u0p6vrw8p"]
+
+[ext_resource type="Texture2D" uid="uid://djv7j7d16ufy0" path="res://data/images/shared/greeny/squished.png" id="1_2j5lk"]
+[ext_resource type="Texture2D" uid="uid://cgjje7u1lvhbk" path="res://data/images/shared/greeny/walk-1.png" id="2_q4bde"]
+[ext_resource type="Texture2D" uid="uid://f6ww34sq5mda" path="res://data/images/shared/greeny/walk-0.png" id="3_6745e"]
+[ext_resource type="Texture2D" uid="uid://ba6mnb003cldh" path="res://data/images/shared/greeny/walk-2.png" id="4_f5y8o"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2j5lk")
+}],
+"loop": 0,
+"name": &"squished",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_q4bde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6745e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_f5y8o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6745e")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 8.0
+}]

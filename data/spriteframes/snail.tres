@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dj5ggdxkk0ub4"]
+
+[ext_resource type="Texture2D" uid="uid://520rvxohqcjm" path="res://data/images/shared/snail/snail-flat.png" id="1_n0lgn"]
+[ext_resource type="Texture2D" uid="uid://ckjiy8bpsqjha" path="res://data/images/shared/snail/snail-0.png" id="1_niy0t"]
+[ext_resource type="Texture2D" uid="uid://bgliwedf0h87o" path="res://data/images/shared/snail/snail-1.png" id="2_n0lgn"]
+[ext_resource type="Texture2D" uid="uid://bhgnwnpke3bdo" path="res://data/images/shared/snail/snail-2.png" id="3_bhhid"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_n0lgn")
+}],
+"loop": 1,
+"name": &"flat",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_niy0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_n0lgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bhhid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_n0lgn")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]

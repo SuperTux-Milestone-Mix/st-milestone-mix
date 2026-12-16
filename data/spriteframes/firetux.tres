@@ -1,0 +1,79 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://t6t5hjcetej7"]
+
+[ext_resource type="Texture2D" uid="uid://dep1orkybpgxx" path="res://data/images/shared/tux/fire/duck-0.png" id="1_fyx0l"]
+[ext_resource type="Texture2D" uid="uid://b0fephpyi8hm6" path="res://data/images/shared/tux/fire/jump-0.png" id="2_5lf4b"]
+[ext_resource type="Texture2D" uid="uid://b5dy3vy2tsh8t" path="res://data/images/shared/tux/fire/kick-0.png" id="3_eak4r"]
+[ext_resource type="Texture2D" uid="uid://buegvtc20vok" path="res://data/images/shared/tux/fire/skid-0.png" id="4_dgkkb"]
+[ext_resource type="Texture2D" uid="uid://bvnvmb2ocdkqu" path="res://data/images/shared/tux/fire/stand-0.png" id="5_tc0wo"]
+[ext_resource type="Texture2D" uid="uid://dkowd1dhe6o26" path="res://data/images/shared/tux/fire/walk-0.png" id="6_l15a5"]
+[ext_resource type="Texture2D" uid="uid://bq1ypvpgypns" path="res://data/images/shared/tux/fire/walk-1.png" id="7_fyx0l"]
+[ext_resource type="Texture2D" uid="uid://ccsbj68xgkf6y" path="res://data/images/shared/tux/fire/walk-2.png" id="8_utgkq"]
+[ext_resource type="Texture2D" uid="uid://b648vbryg46va" path="res://data/images/shared/tux/fire/walk-3.png" id="9_5lf4b"]
+[ext_resource type="Texture2D" uid="uid://chlr28d2hxxv1" path="res://data/images/shared/tux/fire/walk-4.png" id="10_eak4r"]
+[ext_resource type="Texture2D" uid="uid://c711hrejtl3jm" path="res://data/images/shared/tux/fire/walk-5.png" id="11_dgkkb"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fyx0l")
+}],
+"loop": 0,
+"name": &"duck",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_5lf4b")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_eak4r")
+}],
+"loop": 0,
+"name": &"kick",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_dgkkb")
+}],
+"loop": 0,
+"name": &"skid",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_tc0wo")
+}],
+"loop": 0,
+"name": &"stand",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_l15a5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyx0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_utgkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5lf4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_eak4r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_dgkkb")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 12.0
+}]

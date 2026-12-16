@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://cierc2f5ih1ca"]
+
+[ext_resource type="Script" uid="uid://b4wa5d1uiul04" path="res://src/creatures/badguys/jumpy.gd" id="1_4rxgp"]
+[ext_resource type="SpriteFrames" uid="uid://05f7r25idqxi" path="res://data/spriteframes/jumpy.tres" id="2_4rxgp"]
+[ext_resource type="AudioStream" uid="uid://qni5re8f1lq8" path="res://data/sounds/fall.wav" id="3_cf3wk"]
+[ext_resource type="AudioStream" uid="uid://db68gc1ethgab" path="res://data/sounds/squish.wav" id="4_umhkb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_av1ix"]
+size = Vector2(28, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mrsxr"]
+size = Vector2(28, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4rxgp"]
+size = Vector2(318, 480)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_avona"]
+size = Vector2(318, 480)
+
+[node name="Jumpy" type="CharacterBody2D" unique_id=1476310057]
+z_index = 49
+collision_layer = 4
+collision_mask = 261
+script = ExtResource("1_4rxgp")
+
+[node name="Image" type="AnimatedSprite2D" parent="." unique_id=1941396911]
+position = Vector2(-9, -23)
+sprite_frames = ExtResource("2_4rxgp")
+animation = &"jump"
+frame = 2
+centered = false
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1450328402]
+position = Vector2(14, 14)
+shape = SubResource("RectangleShape2D_av1ix")
+
+[node name="TuxDetector" type="Area2D" parent="." unique_id=1833962483]
+collision_layer = 8
+collision_mask = 18
+
+[node name="Collision" type="CollisionShape2D" parent="TuxDetector" unique_id=186144828]
+position = Vector2(14, 14)
+shape = SubResource("RectangleShape2D_mrsxr")
+
+[node name="TuxDetectorLeft" type="Area2D" parent="." unique_id=1131352186]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TuxDetectorLeft" unique_id=1095393130]
+position = Vector2(-159, 1)
+shape = SubResource("RectangleShape2D_4rxgp")
+
+[node name="TuxDetectorRight" type="Area2D" parent="." unique_id=1461301522]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TuxDetectorRight" unique_id=2078779023]
+position = Vector2(191, 1)
+shape = SubResource("RectangleShape2D_avona")
+
+[node name="Fall" type="AudioStreamPlayer2D" parent="." unique_id=44938297]
+stream = ExtResource("3_cf3wk")
+max_distance = 640.0
+panning_strength = 3.0
+
+[node name="Squish" type="AudioStreamPlayer2D" parent="." unique_id=619542171]
+stream = ExtResource("4_umhkb")
+max_distance = 640.0
+panning_strength = 3.0
+
+[node name="Enabler" type="VisibleOnScreenEnabler2D" parent="." unique_id=539630493]
+position = Vector2(-320, 209)
+rect = Rect2(0, -448, 671, 480)
+show_rect = false
